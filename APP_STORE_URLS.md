@@ -1,18 +1,25 @@
 # ListenEasy — App Store URLs
 
-Live site (public repo **listeneasy-web**): https://noainhoa.github.io/listeneasy-web/
-
-Note: the public repo path is `listeneasy-web`, and the website content and App Store listing are branded as **ListenEasy**.
+**Canonical site (use these in App Store Connect):**
 
 | Field | URL |
 |-------|-----|
-| **Privacy Policy URL** | https://noainhoa.github.io/listeneasy-web/privacy.html |
-| **Support URL** | https://noainhoa.github.io/listeneasy-web/support.html |
-| **Marketing URL** (optional) | https://noainhoa.github.io/listeneasy-web/ |
+| **Marketing URL** | https://iknowainhoa.com/listeneasy |
+| **Privacy Policy URL** | https://iknowainhoa.com/listeneasy/privacy |
+| **Support URL** | https://iknowainhoa.com/listeneasy/support |
+| **Accessibility URL** | https://iknowainhoa.com/listeneasy/accessibility |
+
+This GitHub Pages repo is a **legacy mirror**. Prefer iknowainhoa.com.
 
 | Contact | Value |
 |---------|--------|
-| **Email** | noafp@icloud.com |
+| **Email** | hola@iknowainhoa.com |
 | **Primary language** | English (U.S.) |
 | **Team ID** | B7SZQC98ZW |
 | **Bundle ID** | com.iknowainhoa.ListenEasy |
+
+## Accessibility Nutrition Labels (iPhone)
+
+**Check:** VoiceOver, Voice Control, Larger Text, Dark Interface, Differentiate Without Color Alone, Sufficient Contrast, Reduced Motion  
+
+**Leave unchecked:** Captions, Audio Descriptions  
